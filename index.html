@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz Electronică</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="quiz-container">
+
+    <div class="top-bar">
+      <span id="progress"></span>
+      <span>Scor: <span id="score">0</span></span>
+    </div>
+
+    <h2 id="question-text"></h2>
+
+    <img id="question-image" alt="Imagine întrebare">
+
+    <!-- BUTON FORMULĂ -->
+    <button id="formula-btn" class="formula-btn">
+      📐 Afișează formula
+    </button>
+
+    <!-- FORMULĂ -->
+    <div id="formula-box" class="formula-box"></div>
+
+    <!-- RĂSPUNSURI -->
+    <div id="answers"></div>
+
+    <!-- BUTOANE -->
+    <button id="check-btn" class="btn check-btn">✔ Verifică răspunsul</button>
+    <button id="skip-btn" class="btn skip-btn">⏭ Răspunde mai târziu</button>
+    <button id="next-btn" class="btn next-btn">➡ Următoarea întrebare</button>
+
+    <!-- FEEDBACK -->
+    <div id="explanation"></div>
+
+  </div>
+
+  <!-- ORDINEA ESTE FOARTE IMPORTANTĂ -->
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
